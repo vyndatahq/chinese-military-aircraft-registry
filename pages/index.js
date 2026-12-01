@@ -519,7 +519,7 @@ export default function Component() {
 </RadixThemesHeading>
 <RadixThemesLink asChild={true} css={({ ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })} target={(true ? "_blank" : "")}>
 
-<NextLink href={"https://github.com/shallvhack?q=topic%3Aosint&type=all&language=&sort="} passHref={true}>
+<NextLink href={"https://github.com/vyndatahq?q=topic%3Aosint&type=all&language=&sort="} passHref={true}>
 
 <RadixThemesText as={"p"} size={"3"}>
 
